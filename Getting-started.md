@@ -8,9 +8,14 @@ This package abstracts this away, so that when you want to get exactly N amount 
 
 ## Installation
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/)
-Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter with
+Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
 ```sh
 pyrus install PEAR2_Net_Transmitter-alpha
+```
+
+If you've decided to not use the pear2.php.net channel, but instead install directly from the archive distributed at the project page, you can use
+```sh
+pyrus install /path/to/downloaded/archive.tgz
 ```
 
 ### Manual installation

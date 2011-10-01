@@ -1,5 +1,5 @@
 # Installation
-## [Pyrus/PEAR2](http://pear2.php.net/) installation
+## Installation with [Pyrus/PEAR2](http://pear2.php.net/)
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter with
 `pyrus install PEAR2_Net_Transmitter-alpha`
 ## Manual installation

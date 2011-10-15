@@ -17,6 +17,14 @@ If you've decided to not use the pear2.php.net channel, but instead install dire
 ```sh
 pyrus install /path/to/downloaded/archive.tgz
 ```
-
+### Installation with [PEAR](http://pear.php.net/)
+Like most PEAR2 packages, PEAR2_Net_Transmitter is compatible with the [PEAR installer](http://pear.php.net/manual/en/installation.getting.php). However, you have to first discover the PEAR2 channel with
+```sh
+pear channel-discover pear2.php.net
+```
+and only then install PEAR2_Net_Transmitter with
+```sh
+pear install pear2/PEAR2_Net_Transmitter-alpha
+```
 ### Manual installation
 This package has no external dependencies, so you can just extract the contents of the "src" folder wherever you like. To emulate the PEAR2 installer, you can place the files in a folder that's within your include_path.

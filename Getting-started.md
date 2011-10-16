@@ -7,7 +7,7 @@ This package abstracts this away, so that when you want to get exactly N amount 
 * PHP 5.3.0 or later
 
 ## Installation
-### Installation with [Pyrus/PEAR2](http://pear2.php.net/)
+### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
 ```sh
 pyrus install PEAR2_Net_Transmitter-alpha

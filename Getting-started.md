@@ -10,22 +10,38 @@ This package abstracts this away, so that when you want to get exactly N amount 
 ## Installation
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
+
 ```sh
 pyrus install PEAR2_Net_Transmitter-alpha
 ```
 
 If you've decided to not use the pear2.php.net channel, but instead install directly from the archive distributed at the project page, you can use
+
 ```sh
 pyrus install /path/to/downloaded/archive.tgz
 ```
+
 ### Installation with [PEAR](http://pear.php.net/)
 Like most PEAR2 packages, PEAR2_Net_Transmitter is compatible with the [PEAR installer](http://pear.php.net/manual/en/installation.getting.php). However, you have to first discover the PEAR2 channel with
+
 ```sh
 pear channel-discover pear2.php.net
 ```
+
 and only then install PEAR2_Net_Transmitter with
+
 ```sh
 pear install pear2/PEAR2_Net_Transmitter-alpha
 ```
+
+### Direct PHAR usage
+If you download the ".phar" archive, instead of using the PEAR(2) installer, you can just include the archive, and be ready to go, like for example:
+
+```php
+<?php
+require_once 'PEAR2_Net_Transmitter-1.0.0a3.phar';
+//Use any PEAR2_Net_Transmitter class
+```
+
 ### Manual installation
 This package has no external dependencies, so you can just extract the contents of the "src" folder wherever you like. To emulate the PEAR2 installer, you can place the files in a folder that's within your include_path.

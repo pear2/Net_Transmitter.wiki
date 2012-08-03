@@ -5,6 +5,7 @@ PHP has built in support for various types of network streams, such as HTTP and 
 This package abstracts this away, so that when you want to get exactly N amount of bytes, you can be sure the upper levels of your app will be dealing with N bytes. Oh, and the functionality is nicely wrapped in an object (but that's just the icing on the cake).
 ## Requirements
 * PHP 5.3.0 or later
+* [optional] PEAR2_Cache_SHM (bundled with the archive; required only if you use persistent connections)
 
 ## Installation
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)

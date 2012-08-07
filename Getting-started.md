@@ -53,15 +53,15 @@ If you want to get the "cutting edge", unpackaged version of PEAR2_Net_Transmitt
 git clone git://github.com/pear2/Net_Transmitter
 ```
 
-You can also optionally use [Composer](http://getcomposer.org/) to get PEAR2_Cache_SHM. While in the package folder, run:
+__Note: If you plan to contribute to this project, please use GitHub's "fork" feature instead.__
+
+You can also optionally use [Composer](http://getcomposer.org/) to get PEAR2_Cache_SHM, and generate an autoloader for both it and PEAR2_Net_Transmitter. While in the package folder, run:
 
 ```sh
 php composer install
 ```
 
-That will create a folder named "vendor", and in it, it will place PEAR2_Cache_SHM, along with an autoloader (at "vendor/autoload.php"). After that, you can use the gengerated autoloader to load classes from this package and PEAR2_Cache_SHM.
-
-__Note: If you plan to contribute to this project, please use GitHub's "fork" feature instead.__
+That will create a folder named "vendor", and in it, it will place PEAR2_Cache_SHM, along with the autoloader (at "vendor/autoload.php"). After that, you can use the gengerated autoloader to load classes from this package and PEAR2_Cache_SHM.
 
 ## Troubleshooting
 If the package doesn't work, you can download the "phar" file (maybe rename it from ".phar" to ".php"), and run it in your browser or command line.

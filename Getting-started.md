@@ -12,13 +12,13 @@ This package abstracts this away, so that when you want to get exactly N amount 
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
 
 ```sh
-pyrus install PEAR2_Net_Transmitter-alpha
+php pyrus.phar install PEAR2_Net_Transmitter-alpha
 ```
 
 If you've decided to not use the pear2.php.net channel, but instead install directly from the archive distributed at the project page, you can use
 
 ```sh
-pyrus install /path/to/downloaded/archive.tgz
+php pyrus.phar install /path/to/downloaded/archive.tgz
 ```
 
 ### Installation with [PEAR](http://pear.php.net/)
@@ -45,6 +45,23 @@ require_once 'PEAR2_Net_Transmitter-1.0.0a3.phar';
 
 ### Manual installation
 This package has no external dependencies, so you can just download an archive, and extract the contents of the "src" folder wherever you like. To emulate the PEAR2 installer, you can place the files in a folder that's within your include_path.
+
+### Installation from the repository (with [Git](http://git-scm.com/))
+If you want to get the "cutting edge", unpackaged version of PEAR2_Net_Transmitter, you'll need to have Git. Once you have it, create a folder to place the package in, navigate to it from the command line, and execute the following command:
+
+```sh
+git clone git://github.com/pear2/Net_Transmitter
+```
+
+You can also optionally use [Composer](http://getcomposer.org/) to get PEAR2_Cache_SHM. While in the package folder, run:
+
+```sh
+php composer install
+```
+
+That will create a folder named "vendor", and in it, it will place PEAR2_Cache_SHM, along with an autoloader (at "vendor/autoload.php"). After that, you can use the gengerated autoloader to load classes from this package and PEAR2_Cache_SHM.
+
+__Note: If you plan to contribute to this project, please use GitHub's "fork" feature instead.__
 
 ## Troubleshooting
 If the package doesn't work, you can download the "phar" file (maybe rename it from ".phar" to ".php"), and run it in your browser or command line.

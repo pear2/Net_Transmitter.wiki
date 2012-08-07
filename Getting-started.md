@@ -8,6 +8,16 @@ This package abstracts this away, so that when you want to get exactly N amount 
 * [optional] [PEAR2_Cache_SHM](http://pear2.github.com/Cache_SHM/) (bundled with the archive; needed only if you use persistent connections)
 
 ## Installation
+### Direct PHAR usage
+If you download the ".phar" archive, you can just include the archive, and be ready to go, like for example:
+
+```php
+<?php
+//You may want to include a namespace declaration here
+require_once 'PEAR2_Net_Transmitter-1.0.0a3.phar';
+//Use any PEAR2_Net_Transmitter class from here on
+```
+
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
 
@@ -32,15 +42,6 @@ and only then install PEAR2_Net_Transmitter with
 
 ```sh
 pear install pear2/PEAR2_Net_Transmitter-alpha
-```
-
-### Direct PHAR usage
-If you download the ".phar" archive, instead of using the PEAR(2) installer, you can just include the archive, and be ready to go, like for example:
-
-```php
-<?php
-require_once 'PEAR2_Net_Transmitter-1.0.0a3.phar';
-//Use any PEAR2_Net_Transmitter class
 ```
 
 ### Manual installation

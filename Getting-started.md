@@ -5,7 +5,6 @@ PHP has built in support for various types of network streams, such as HTTP and 
 This package abstracts this away, so that when you want to get exactly N amount of bytes, you can be sure the upper levels of your app will be dealing with N bytes. Oh, and the functionality is nicely wrapped in an object (but that's just the icing on the cake).
 ## Requirements
 * PHP 5.3.0 or later
-* The [stream_socket_client() function](http://php.net/stream_socket_client) (it's part of the PHP core, but many shared hosts disable it)
 * [optional] [PEAR2_Cache_SHM](http://pear2.github.com/Cache_SHM/) (bundled with the archive; needed only if you use persistent connections)
 
 ## Installation

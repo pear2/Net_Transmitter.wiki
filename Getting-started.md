@@ -5,6 +5,7 @@ PHP has built in support for various types of network streams, such as HTTP and 
 This package abstracts this away, so that when you want to get exactly N amount of bytes, you can be sure the upper levels of your app will be dealing with N bytes. Oh, and the functionality is nicely wrapped in an object (but that's just the icing on the cake).
 ## Requirements
 * PHP 5.3.0 or later
+* [optional] The OpenSSL extension (bundled with PHP by default; needs to be enabled in php.ini or during compilation; required only if you want to use encrypted connections)
 * [optional] [PEAR2_Cache_SHM](http://pear2.github.com/Cache_SHM/) (bundled with the archive; needed only if you use persistent connections)
 
 ## Installation
@@ -14,7 +15,7 @@ If you download the ".phar" archive, you can just include the archive, and be re
 ```php
 <?php
 //You may want to include a namespace declaration here
-require_once 'PEAR2_Net_Transmitter-1.0.0a3.phar';
+require_once 'PEAR2_Net_Transmitter-1.0.0a4.phar';
 //Use any PEAR2_Net_Transmitter class from here on
 ```
 
@@ -44,25 +45,36 @@ and only then install PEAR2_Net_Transmitter with
 pear install pear2/PEAR2_Net_Transmitter-alpha
 ```
 
+### Installation with [Composer](http://getcomposer.org/)
+This package is [available from packagist.org](https://packagist.org/packages/pear2/net_transmitter), so all you have to do is add
+```json
+"require": {
+    "pear2/net_transmitter": ">=1.0.0a4"
+}
+```
+
+to your project's composer.json file.
+
+Due to the way composer works, you need to add optional dependencies manually. So for example, if you want to use persistent connections, your file would have to look more like:
+```json
+"require": {
+    "pear2/net_transmitter": ">=1.0.0a4",
+    "pear2/cache_shm": ">=0.1.2"
+}
+```
+
 ### Manual installation
 This package has no external dependencies, so you can just download an archive, and extract the contents of the "src" folder wherever you like. To emulate the PEAR2 installer, you can place the files in a folder that's within your include_path.
 
 ### Installation from the repository (with [Git](http://git-scm.com/))
-If you want to get the "cutting edge", unpackaged version of PEAR2_Net_Transmitter, you'll need to have Git. Once you have it, create a folder to place the package in, navigate to it from the command line, and execute the following command:
+If you want to get the "cutting edge", unpackaged version of PEAR2_Net_Transmitter, you'll need to have Git. Once you have it, create a folder to place the package and its dependencies in, navigate to it from the command line, and execute the following commands:
 
 ```sh
-git clone git://github.com/pear2/Net_Transmitter
+git clone https://github.com/pear2/Net_Transmitter.git Net_Transmitter.git
+git clone https://github.com/pear2/Cache_SHM.git Cache_SHM.git
 ```
 
-__Note: If you plan to contribute to this project, please use GitHub's "fork" feature instead.__
-
-You can also optionally use [Composer](http://getcomposer.org/) to get PEAR2_Cache_SHM, and generate an autoloader for both it and PEAR2_Net_Transmitter. While in the package folder, run:
-
-```sh
-php composer install
-```
-
-That will create a folder named "vendor", and in it, it will place PEAR2_Cache_SHM, along with the autoloader (at "vendor/autoload.php"). After that, you can use the gengerated autoloader to load classes from this package and PEAR2_Cache_SHM.
+__Note: If you plan to contribute to this project, please use GitHub's "fork" feature instead, and then apply "git clone" on *it*, instead of the original repository.__
 
 ## Troubleshooting
 If the package doesn't work, you can download the "phar" file (maybe rename it from ".phar" to ".php"), and run it in your browser or command line.

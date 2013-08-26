@@ -46,6 +46,8 @@ This package abstracts this away, so that when you want to get exactly N amount 
     </tbody>
 </table>
 
+* Same problem as above exists with stream_socket_server(), and by extension, stream_socket_accept()... allow for the appropriate executable to accept incoming connections to allow proper work of TcpServerConnection.
+
 ## Installation
 ### Direct PHAR usage
 If you download the ".phar" archive, you can just include the archive, and be ready to go, like for example:

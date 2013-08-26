@@ -11,7 +11,7 @@ This package abstracts this away, so that when you want to get exactly N amount 
 * [optional] [PEAR2_Cache_SHM](http://pear2.github.com/Cache_SHM/) (bundled with the archive; needed only if you use persistent connections)
 
 ### Notes
-* Many shared web hosts choose to disable stream_socket_client(), and it's close relative fsockopen() as well. When they don't disable them, they often render them next to useless by forbidding outgoing connections with the server's firewall. Often, popular ports, such as 21, 80, 443, and similar are allowed, so if you're making an application that normally requires connecting to a different port, you may try to switch to one of these ports instead. If even that doesn't work, you need to contact your host. If you're on your own server, and fail to connect, configure your server's firewall so that it enables PHP to make outgoing connections (at least to the ip:port combo of where your router uses the API service). Depending on how you run PHP as:
+* Many shared web hosts choose to disable stream_socket_client(), and it's close relative fsockopen() as well. When they don't disable them, they often render them next to useless by forbidding outgoing connections with the server's firewall. Often, popular ports, such as 21, 80, 443, and similar are allowed, so if you're making an application that normally requires connecting to a different port, you may try to switch to one of these ports instead. If even that doesn't work, you need to contact your host. If you're on your own server, and fail to connect, configure your server's firewall so that it enables PHP to make outgoing connections (at least to the ip:port combo of to which you want to connect). Depending on how you run PHP as:
 <table>
     <thead>
         <tr>

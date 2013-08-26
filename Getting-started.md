@@ -5,8 +5,8 @@ PHP has built in support for various types of network streams, such as HTTP and 
 This package abstracts this away, so that when you want to get exactly N amount of bytes, you can be sure the upper levels of your app will be dealing with N bytes. Oh, and the functionality is nicely wrapped in an object (but that's just the icing on the cake).
 ## Requirements
 * PHP 5.3.0 or later
-* Enabled outgoing connections with [stream_socket_client()](http://php.net/stream_socket_client) when using TcpClient.
-* Enabled incoming connections with [stream_socket_accept()](http://php.net/stream_socket_accept) when using TcpServerConnection.
+* Enabled **outgoing** connections with [stream_socket_client()](http://php.net/stream_socket_client) when using TcpClient.
+* Enabled **incoming** connections with [stream_socket_accept()](http://php.net/stream_socket_accept) when using TcpServerConnection.
 * [optional] The OpenSSL extension (bundled with PHP by default; needs to be enabled in php.ini or during compilation; required only if you want to use encrypted connections)
 * [optional] [PEAR2_Cache_SHM](http://pear2.github.com/Cache_SHM/) (bundled with the archive; needed only if you use persistent connections)
 
@@ -46,7 +46,7 @@ This package abstracts this away, so that when you want to get exactly N amount 
     </tbody>
 </table>
 
-* Same problem as above exists with stream_socket_server(), and by extension, stream_socket_accept()... allow for the appropriate executable to accept incoming connections to allow proper work of TcpServerConnection.
+* Same problem as above exists with stream_socket_server(), and by extension, stream_socket_accept(). Allow for the appropriate executable to accept incoming connections to allow proper work of TcpServerConnection.
 
 ## Installation
 ### Direct PHAR usage

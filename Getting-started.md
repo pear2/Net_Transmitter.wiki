@@ -46,20 +46,24 @@ pear install pear2/PEAR2_Net_Transmitter-alpha
 ```
 
 ### Installation with [Composer](http://getcomposer.org/)
-This package is [available from packagist.org](https://packagist.org/packages/pear2/net_transmitter), so all you have to do is add
+This package is [available from packagist.org](https://packagist.org/packages/pear2/net_transmitter), so all you have to do is have
 ```json
-"require": {
-    "pear2/net_transmitter": ">=1.0.0a4"
+{
+    "require": {
+        "pear2/net_transmitter": ">=1.0.0a4"
+    }
 }
 ```
 
-to your project's composer.json file.
+as your project's composer.json file.
 
 Due to the way composer works, you need to add optional dependencies manually. So for example, if you want to use persistent connections, your file would have to look more like:
 ```json
-"require": {
-    "pear2/net_transmitter": ">=1.0.0a4",
-    "pear2/cache_shm": ">=0.1.2"
+{
+    "require": {
+        "pear2/net_transmitter": ">=1.0.0a4",
+        "pear2/cache_shm": ">=0.1.2"
+    }
 }
 ```
 

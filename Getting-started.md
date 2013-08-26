@@ -5,8 +5,45 @@ PHP has built in support for various types of network streams, such as HTTP and 
 This package abstracts this away, so that when you want to get exactly N amount of bytes, you can be sure the upper levels of your app will be dealing with N bytes. Oh, and the functionality is nicely wrapped in an object (but that's just the icing on the cake).
 ## Requirements
 * PHP 5.3.0 or later
+* Enabled outgoing connections with [stream_socket_client()](http://php.net/stream_socket_client).
 * [optional] The OpenSSL extension (bundled with PHP by default; needs to be enabled in php.ini or during compilation; required only if you want to use encrypted connections)
 * [optional] [PEAR2_Cache_SHM](http://pear2.github.com/Cache_SHM/) (bundled with the archive; needed only if you use persistent connections)
+
+### Notes
+* Many shared web hosts choose to disable stream_socket_client(), and it's close relative fsockopen() as well. When they don't disable them, they often render them useless by forbidding outgoing connections with the server's firewall. A frequently possible workaround is to use the API service on a different, more popular port, such as 21, 80, 443, or something similar. If even that doesn't work, you need to contact your host. If you're on your own server, and fail to connect, configure your server's firewall so that it enables PHP to make outgoing connections (at least to the ip:port combo of where your router uses the API service). Depending on how you run PHP as:
+<table>
+    <thead>
+        <tr>
+            <th rowspan="2">PHP running as (SAPI)</th>
+            <th rowspan="2">Executable folder</th>
+            <th colspan="2">Executable file to whitelist</th>
+        </tr>
+        <tr>
+            <th>UNIX</th>
+            <th>Windows</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Apache module</td>
+            <td>Apache's "bin" folder</td>
+            <td>httpd</td>
+            <td>httpd.exe</td>
+        </tr>
+        <tr>
+            <td>(F)CGI</td>
+            <td>PHP's folder</td>
+            <td>php-cgi</td>
+            <td>php-cgi.exe</td>
+        </tr>
+        <tr>
+            <td>CLI</td>
+            <td>PHP's folder</td>
+            <td>php</td>
+            <td>php.exe</td>
+        </tr>
+    </tbody>
+</table>
 
 ## Installation
 ### Direct PHAR usage

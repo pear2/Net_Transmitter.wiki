@@ -55,7 +55,7 @@ If you download the ".phar" archive, you can just include the archive, and be re
 ```php
 <?php
 //You may want to include a namespace declaration here
-require_once 'PEAR2_Net_Transmitter-1.0.0a4.phar';
+require_once 'PEAR2_Net_Transmitter-1.0.0b1.phar';
 //Use any PEAR2_Net_Transmitter class from here on
 ```
 
@@ -63,7 +63,7 @@ require_once 'PEAR2_Net_Transmitter-1.0.0a4.phar';
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
 
 ```sh
-php pyrus.phar install PEAR2_Net_Transmitter-alpha
+php pyrus.phar install PEAR2_Net_Transmitter-beta
 ```
 
 If you've decided to not use the pear2.php.net channel, but instead install directly from the archive distributed at the project page, you can use
@@ -82,29 +82,20 @@ pear channel-discover pear2.php.net
 and only then install PEAR2_Net_Transmitter with
 
 ```sh
-pear install pear2/PEAR2_Net_Transmitter-alpha
+pear install pear2/PEAR2_Net_Transmitter-beta
 ```
 
 ### Installation with [Composer](http://getcomposer.org/)
-This package is [available from packagist.org](https://packagist.org/packages/pear2/net_transmitter), so all you have to do is have
-```json
-{
-    "require": {
-        "pear2/net_transmitter": ">=1.0.0a4"
-    }
-}
+This package is [available from packagist.org](https://packagist.org/packages/pear2/net_transmitter), so all you have to do is to go to your project's directory (where your composer.json is), and run
+
+```sh
+composer require pear2/net_transmitter:*@beta
 ```
 
-as your project's composer.json file.
+Due to the way composer works, you need to add each optional dependency manually. So for example, if you want to use persistent connections, you'd also need to execute
 
-Due to the way composer works, you need to add optional dependencies manually. So for example, if you want to use persistent connections, your file would have to look more like:
-```json
-{
-    "require": {
-        "pear2/net_transmitter": ">=1.0.0a4",
-        "pear2/cache_shm": ">=0.1.2"
-    }
-}
+```sh
+composer require pear2/cache_shm:*@alpha
 ```
 
 ### Manual installation

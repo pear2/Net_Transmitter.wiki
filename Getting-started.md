@@ -55,7 +55,7 @@ If you download the ".phar" archive, you can just include the archive, and be re
 ```php
 <?php
 //You may want to include a namespace declaration here
-require_once 'PEAR2_Net_Transmitter-1.0.0b1.phar';
+require_once 'PEAR2_Net_Transmitter-1.0.0b2.phar';
 //Use any PEAR2_Net_Transmitter class from here on
 ```
 
